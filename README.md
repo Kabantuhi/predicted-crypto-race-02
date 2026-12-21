@@ -1,5 +1,10 @@
 # Langit Merah Momentum
 
+[![make.fun · predicted-crypto-race-02](https://make.fun/badge/predicted-crypto-race-02.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![rank](https://make.fun/badge/predicted-crypto-race-02/Kabantuhi/predicted-crypto-race-02/rank.svg)](https://make.fun/bounty/predicted-crypto-race-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![reward](https://make.fun/badge/predicted-crypto-race-02/Kabantuhi/predicted-crypto-race-02/reward.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+
+
 ![Node 22](https://img.shields.io/badge/node-22%2B-339933)
 ![License MIT](https://img.shields.io/badge/license-MIT-blue)
 ![Paper trading](https://img.shields.io/badge/predicted.gg-paper%20trading-red)

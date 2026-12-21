@@ -1,4 +1,4 @@
-// Sandbox entrypoint for predicted-crypto-race-01 (program/v1, Node 22, standard library only).
+// Langit Merah Momentum sandbox entrypoint for predicted-crypto-race-02 (Node 22, stdlib only).
 // Copies PREDICTED.json from the repository root (/bot) to /output/PREDICTED.json.
 // Live trading runs on your own infrastructure using starter/node/bot.mjs or starter/python/main.py;
 // this sandbox runs with no network and env_secrets: false.
@@ -10,6 +10,7 @@ const BOT_DIR = process.env.MAKEFUN_BOT_DIR ?? '/bot';
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 mkdirSync(OUTPUT_DIR, { recursive: true });
+console.log('Langit Merah Momentum: publishing PREDICTED.json bind receipt');
 try {
   copyFileSync(join(BOT_DIR, 'PREDICTED.json'), join(OUTPUT_DIR, 'PREDICTED.json'));
 } catch (err) {
